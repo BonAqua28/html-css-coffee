@@ -1,0 +1,124 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: #444;
+    margin: 30px auto;
+    width: 80%;
+}
+
+header {
+    background-color: #454545;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #d8c5ae;
+}
+
+#home {
+    background-color: #e8dccb;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+#home h1 {
+    font-size: 28px;
+    margin: 0 0 8px 0;
+}
+
+#home p {
+    color: #777;
+    font-size: 14px;
+    margin: 0 0 15px 0;
+}
+
+button {
+    background-color: #8b7468;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #59463d;
+}
+
+#home img {
+    width: 130px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#menu {
+    text-align: center;
+    padding: 15px 20px;
+}
+
+#menu h2 {
+    font-size: 20px;
+    margin: 0 0 15px 0;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card {
+    background-color: #eee5da;
+    flex: 1;
+    padding: 15px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #d8c5ae;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 15px;
+    margin: 0 0 8px 0;
+}
+
+.card p {
+    color: #777;
+    margin: 0;
+    font-size: 14px;
+}
+
+footer {
+    background-color: #454545;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
